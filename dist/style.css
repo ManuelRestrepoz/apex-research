@@ -85,3 +85,7 @@ header nav a[aria-current="page"],header nav a:hover { color:#76c4ff; }
   header .headbtn { grid-area:1/2; }
   .guide-split { grid-template-columns:1fr;gap:24px; }
 }
+
+.vial-price { color:#e3edf8;font-size:1rem;line-height:1.4;font-variant-numeric:tabular-nums; }
+.card-link .vial-price { margin:0 20px 18px; }
+.detail-copy .vial-price { margin-top:8px; }
