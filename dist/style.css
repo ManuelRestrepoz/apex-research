@@ -56,3 +56,32 @@
   .detail-photo img { height: 265px; }
   .detail { padding: 24px 0 44px; }
 }
+
+/* Educational guide */
+header nav a[aria-current="page"],header nav a:hover { color:#76c4ff; }
+.guide { background:#080d14;color:#f2f6fa; }
+.guide-head { background:linear-gradient(115deg,#091019,#0b1e34);border-block:1px solid #233247; }
+.guide-split { display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:6%;padding-block:clamp(42px,6vw,92px); }
+.guide-lead,.guide-body p,.chain figcaption { color:#bfccdb;line-height:1.65; }
+.guide-lead { font-size:clamp(17px,1.6vw,21px);margin-top:24px;max-width:50ch; }
+.chain { margin:0;padding:clamp(18px,3vw,46px);border:1px solid #29445f;border-radius:10px;background:#0a1420; }
+.chain-labels { display:flex;position:relative;justify-content:space-between; }
+.chain-labels:before { content:"";position:absolute;inset:29px 12% auto;height:2px;background:#2c81bf; }
+.chain-labels div { position:relative;display:grid;justify-items:center;gap:10px;color:#bed9ed; }
+.chain strong { display:grid;place-items:center;width:60px;height:60px;background:#102a42;border:1px solid #438fc5;border-radius:50%;font:26px ui-monospace,monospace;color:#93d7ff; }
+.chain figcaption { font-size:15px;margin-top:28px;padding-top:16px;border-top:1px solid #253c52; }
+.guide-body { max-width:900px;padding-block:24px 68px; }
+.guide-body section { padding-top:38px; }
+.guide-body h2 { font-size:clamp(28px,3.2vw,42px);letter-spacing:-.045em;line-height:1.12; }
+.guide-body p { max-width:78ch;font-size:17px;margin-top:14px; }
+.examples { margin-top:24px; }
+.examples>div { padding:22px 0;border-top:1px solid #27374b; }
+.examples h3 { color:#8bcaff;font-size:23px;letter-spacing:-.025em; }
+.examples a,.guide-end a { display:inline-block;margin-top:14px;color:#8bcaff;text-decoration:underline;text-underline-offset:4px; }
+.guide-end { border-top:1px solid #27374b; }
+@media(max-width:760px) {
+  header .bar { display:grid;height:auto;grid-template-columns:1fr auto;padding-block:12px 0;row-gap:8px; }
+  header nav { display:flex;grid-column:1/-1;grid-row:2;width:100%;gap:clamp(15px,5vw,32px);padding:10px 0 12px;flex-wrap:wrap; }
+  header .headbtn { grid-area:1/2; }
+  .guide-split { grid-template-columns:1fr;gap:24px; }
+}
